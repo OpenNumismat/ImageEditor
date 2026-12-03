@@ -15,7 +15,7 @@
     </message>
     <message>
         <source>Camera Error</source>
-        <translation type="unfinished"/>
+        <translation>相机错误</translation>
     </message>
 </context>
 <context>
