@@ -337,7 +337,7 @@
     </message>
     <message>
         <source>Crop after background remover</source>
-        <translation type="unfinished"/>
+        <translation>背景移除后自动裁剪</translation>
     </message>
     <message>
         <source>Window background color</source>
