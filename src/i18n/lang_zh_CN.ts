@@ -212,7 +212,7 @@
     </message>
     <message>
         <source>Downloading AI model %s</source>
-        <translation type="unfinished"/>
+        <translation>正在下载 AI 模型 %s</translation>
     </message>
     <message>
         <source>Downloading AI model %s (%d MB)</source>
