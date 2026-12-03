@@ -220,7 +220,7 @@
     </message>
     <message>
         <source>Failed to download: %s</source>
-        <translation type="unfinished"/>
+        <translation>下载失败：%s</translation>
     </message>
     <message>
         <source>Cut left half</source>
@@ -236,7 +236,7 @@
     </message>
     <message>
         <source>Camera</source>
-        <translation type="unfinished"/>
+        <translation>相机</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
