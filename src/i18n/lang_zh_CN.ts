@@ -216,7 +216,7 @@
     </message>
     <message>
         <source>Downloading AI model %s (%d MB)</source>
-        <translation type="unfinished"/>
+        <translation>正在下载 AI 模型 %s (%d MB)</translation>
     </message>
     <message>
         <source>Failed to download: %s</source>
