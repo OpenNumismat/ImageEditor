@@ -299,7 +299,7 @@
     </message>
     <message>
         <source>Open folder...</source>
-        <translation type="unfinished"/>
+        <translation>打开文件夹…</translation>
     </message>
     <message>
         <source>Open image folder</source>
