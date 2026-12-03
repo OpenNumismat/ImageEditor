@@ -196,7 +196,7 @@
     </message>
     <message>
         <source>Transparency will be lost when saving in the selected format. Continue?</source>
-        <translation type="unfinished"/>
+        <translation>使用所选格式保存时，透明效果将会丢失。是否继续？</translation>
     </message>
     <message>
         <source>Image was changed. Save changes?</source>
