@@ -272,7 +272,7 @@
     </message>
     <message>
         <source>Remove background</source>
-        <translation type="unfinished"/>
+        <translation>移除背景</translation>
     </message>
     <message>
         <source>Settings...</source>
