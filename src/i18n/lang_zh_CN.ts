@@ -252,7 +252,7 @@
     </message>
     <message>
         <source>Previous image</source>
-        <translation>预览图片</translation>
+        <translation>上一张图片</translation>
     </message>
     <message>
         <source>Next image</source>
