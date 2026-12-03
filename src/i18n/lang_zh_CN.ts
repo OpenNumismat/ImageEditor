@@ -276,7 +276,7 @@
     </message>
     <message>
         <source>Settings...</source>
-        <translation type="unfinished"/>
+        <translation>设置…</translation>
     </message>
     <message>
         <source>Cancel</source>
