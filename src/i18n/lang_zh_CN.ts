@@ -252,7 +252,7 @@
     </message>
     <message>
         <source>Previous image</source>
-        <translation type="unfinished"/>
+        <translation>预览图片</translation>
     </message>
     <message>
         <source>Next image</source>
