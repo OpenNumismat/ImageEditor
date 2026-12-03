@@ -268,7 +268,7 @@
     </message>
     <message>
         <source>Next record</source>
-        <translation type="unfinished"/>
+        <translation>下一条记录</translation>
     </message>
     <message>
         <source>Remove background</source>
