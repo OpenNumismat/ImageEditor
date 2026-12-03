@@ -244,7 +244,7 @@
     </message>
     <message>
         <source>Show Scroll Panel</source>
-        <translation type="unfinished"/>
+        <translation>显示滚动面板</translation>
     </message>
     <message>
         <source>Open File</source>
