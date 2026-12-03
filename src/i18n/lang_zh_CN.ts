@@ -264,7 +264,7 @@
     </message>
     <message>
         <source>Previous record</source>
-        <translation type="unfinished"/>
+        <translation>上一条记录</translation>
     </message>
     <message>
         <source>Next record</source>
