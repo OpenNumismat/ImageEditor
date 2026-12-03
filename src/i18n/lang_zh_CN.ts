@@ -333,7 +333,7 @@
     </message>
     <message>
         <source>Background remover AI model</source>
-        <translation type="unfinished"/>
+        <translation>背景移除 AI 模型</translation>
     </message>
     <message>
         <source>Crop after background remover</source>
