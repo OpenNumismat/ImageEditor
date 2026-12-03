@@ -348,7 +348,7 @@
     <name>WindowSettingsDialog</name>
     <message>
         <source>Transparent</source>
-        <translation type="unfinished"/>
+        <translation>透明</translation>
     </message>
     <message>
         <source>Color</source>
