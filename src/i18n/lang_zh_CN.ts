@@ -303,7 +303,7 @@
     </message>
     <message>
         <source>Open image folder</source>
-        <translation type="unfinished"/>
+        <translation>打开图片文件夹</translation>
     </message>
 </context>
 <context>
